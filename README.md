@@ -70,34 +70,34 @@ The global **OLAP database and real-time analytics** market is valued at roughly
 
 ## 🔓 Open-Source GitHub Projects
 
-- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
+- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub_Stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
   **Real-time analytics database management system**—**Apache 2.0**, C++, **51.8k+ stars**. **Columnar storage** with vectorized query execution, LSM-tree MergeTree engines, and aggressive data pruning. **Best for**: teams wanting high-performance columnar analytics for event data—accepting operational ownership of the cluster.
 
-- **[OpenObserve](https://github.com/openobserve/openobserve)** [![GitHub stars](https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white)](https://github.com/openobserve/openobserve/stargazers)  
+- **[OpenObserve](https://github.com/openobserve/openobserve)** [![GitHub_Stars](https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white)](https://github.com/openobserve/openobserve/stargazers)  
   **Cloud-native observability platform**—**Apache 2.0**, Rust, **23.5k+ stars**. Built for logs, metrics, traces, and RUM with SQL/PromQL support and S3-backed Parquet storage. **Best for**: teams wanting an all-in-one, low-cost Elasticsearch/Datadog alternative.
 
-- **[VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics)** [![GitHub stars](https://img.shields.io/github/stars/VictoriaMetrics/VictoriaMetrics?style=social&color=white)](https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers)  
+- **[VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics)** [![GitHub_Stars](https://img.shields.io/github/stars/VictoriaMetrics/VictoriaMetrics?style=social&color=white)](https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers)  
   **Fast, cost-effective monitoring solution and time-series database**—**Apache 2.0**, Go, **18.4k+ stars**. Drop-in Prometheus replacement with high compression and horizontal scalability. **Best for**: high-cardinality metrics and time-series telemetry at scale.
 
-- **[QuestDB](https://github.com/questdb/questdb)** [![GitHub stars](https://img.shields.io/github/stars/questdb/questdb?style=social&color=white)](https://github.com/questdb/questdb/stargazers)  
+- **[QuestDB](https://github.com/questdb/questdb)** [![GitHub_Stars](https://img.shields.io/github/stars/questdb/questdb?style=social&color=white)](https://github.com/questdb/questdb/stargazers)  
   **High-performance time-series SQL database**—**Apache 2.0**, Java/C++, **17.6k+ stars**. Columnar storage with SIMD-accelerated execution and InfluxDB line protocol support. **Best for**: ultra-low-latency ingestion and time-series SQL analytics.
 
-- **[Apache Doris](https://github.com/apache/doris)** [![GitHub stars](https://img.shields.io/github/stars/apache/doris?style=social&color=white)](https://github.com/apache/doris/stargazers)  
+- **[Apache Doris](https://github.com/apache/doris)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/doris?style=social&color=white)](https://github.com/apache/doris/stargazers)  
   **MPP-based real-time analytical database**—**Apache 2.0**, C++/Java, **16.4k+ stars**. Supports both high-concurrency point queries and high-throughput ad-hoc OLAP with full MySQL protocol compatibility. **Best for**: unified real-time reporting, logs, and lakehouse analytics.
 
-- **[Apache Druid](https://github.com/apache/druid)** [![GitHub stars](https://img.shields.io/github/stars/apache/druid?style=social&color=white)](https://github.com/apache/druid/stargazers)  
+- **[Apache Druid](https://github.com/apache/druid)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/druid?style=social&color=white)](https://github.com/apache/druid/stargazers)  
   **High-performance real-time analytics database**—**Apache 2.0**, Java, **14.1k+ stars**. **Ingests from Kafka and batch sources**; data is immediately queryable upon ingestion. **Critical limitations**: **does not support JOINs** (single-table only) and **does not support SQL** in the open-source version—uses a BigTable-like API. **Best for**: teams needing real-time ingestion and fast single-table aggregation.
 
-- **[StarRocks](https://github.com/StarRocks/starrocks)** [![GitHub stars](https://img.shields.io/github/stars/StarRocks/starrocks?style=social&color=white)](https://github.com/StarRocks/starrocks/stargazers)  
+- **[StarRocks](https://github.com/StarRocks/starrocks)** [![GitHub_Stars](https://img.shields.io/github/stars/StarRocks/starrocks?style=social&color=white)](https://github.com/StarRocks/starrocks/stargazers)  
   **Next-gen sub-second MPP OLAP database**—**Apache 2.0**, C++/Java, **12.4k+ stars**. Vectorized engine with CBO optimizer, excelling at multi-table JOINs and real-time mutable data. **Best for**: real-time analytics requiring complex JOINs without denormalization.
 
-- **[GreptimeDB](https://github.com/GreptimeTeam/greptimedb)** [![GitHub stars](https://img.shields.io/github/stars/GreptimeTeam/greptimedb?style=social&color=white)](https://github.com/GreptimeTeam/greptimedb/stargazers)  
+- **[GreptimeDB](https://github.com/GreptimeTeam/greptimedb)** [![GitHub_Stars](https://img.shields.io/github/stars/GreptimeTeam/greptimedb?style=social&color=white)](https://github.com/GreptimeTeam/greptimedb/stargazers)  
   **Cloud-native unified observability database**—**Apache 2.0**, Rust, **6.9k+ stars**. Combines metrics, logs, and traces in a single distributed engine with SQL and PromQL. **Best for**: unified cloud-native telemetry on object storage.
 
-- **[Apache Pinot](https://github.com/apache/pinot)** [![GitHub stars](https://img.shields.io/github/stars/apache/pinot?style=social&color=white)](https://github.com/apache/pinot/stargazers)  
+- **[Apache Pinot](https://github.com/apache/pinot)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/pinot?style=social&color=white)](https://github.com/apache/pinot/stargazers)  
   **Real-time distributed OLAP datastore**—**Apache 2.0**, Java, **6.2k+ stars**. **Ingests from batch (HDFS, S3, ADLS, GCS) and stream (Kafka) sources**; purpose-built for low-latency, high-throughput user-facing analytics. **Best for**: teams needing user-facing real-time analytics—accepting Pinot's segment-based architecture.
 
-- **[ScubaDuck](https://github.com/ezyang/scubaduck)** [![GitHub stars](https://img.shields.io/github/stars/ezyang/scubaduck?style=social&color=white)](https://github.com/ezyang/scubaduck/stargazers)  
+- **[ScubaDuck](https://github.com/ezyang/scubaduck)** [![GitHub_Stars](https://img.shields.io/github/stars/ezyang/scubaduck?style=social&color=white)](https://github.com/ezyang/scubaduck/stargazers)  
   **Reimplementation of Scuba's frontend query interface with DuckDB**—**63 stars**. Brings Scuba's **exploration-oriented UI** (time series by default, always-visible filters/groupings, URL-as-query-history) to DuckDB. **Best for**: developers wanting Scuba-style exploratory query UX on local DuckDB data.
 
 - **[Wadjet](https://pkg.go.dev/module/wadjet)**  
