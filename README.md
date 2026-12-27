@@ -1,8 +1,17 @@
-# Awesome-High-Speed-Telemetry-Analytics
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome High-Speed Telemetry Analytics Banner" width="100%" />
+</p>
 
-# Awesome-High-Speed-Telemetry-Analytics
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-High-Speed-Telemetry-Analytics/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-High-Speed-Telemetry-Analytics?style=flat-square" alt="Stars"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-## Top High-Speed Telemetry Analytics Ecosystem
+# ⚡ Awesome High-Speed Telemetry Analytics
+
+## 🚀 Top High-Speed Telemetry Analytics Ecosystem
 
 
 
@@ -30,101 +39,69 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🔓 Open-Source GitHub Projects](#-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
+- [⚠️ Disclaimer](#️-disclaimer)
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+## 📊 Sector Overview & Market Dynamics
 
-- [How to Contribute](#how-to-contribute)
+The global **OLAP database and real-time analytics** market is valued at roughly **$12B–$13.5B+** (2025–2026), with broader **observability platforms** adding **$10B+** as enterprises ingest massive volumes of OpenTelemetry logs, metrics, and traces. The sector is **concentrated at the top** among cloud giants and observability leaders (e.g., Snowflake, Datadog), yet **moderately fragmented at the specialized engine layer**, where open-source columnar and time-series engines compete fiercely with no single winner-take-all standard.
 
-- [Disclaimer](#disclaimer)
+## ☁️ SaaS/Hosted Platforms
 
-
-
-## SaaS/Hosted Platforms
-
-
-
-- **[Datadog (Scuba lineage)](https://www.datadoghq.com/)**  
-
-  **High-cardinality observability** built on event analytics—Datadog's platform traces its lineage to Scuba Analytics (formerly Interana), the real-time behavioral analytics engine founded by former Facebook engineers . Scuba's query engine was designed for self-service exploration of large-scale event data at full resolution . **Best for**: teams wanting high-cardinality observability with a mature event-analytics engine—accepting Datadog's per-host and metered pricing model.
-
-
-
-- **[Imply (Apache Druid)](https://imply.io/)**  
-
-  **Commercial platform built on Apache Druid**—adds a **SQL layer** (proprietary) that translates SQL to Druid's native query API, plus a visualization module and pre-computation for query acceleration . **Critical caveat**: **Druid does not support JOINs**—it is single-table only—and the open-source version does not support SQL . Imply's SQL layer bridges this gap but still does not enable JOINs . **Best for**: organizations wanting Druid's real-time ingestion with SQL access—accepting single-table limitations.
-
-
-
-- **[StarTree (Apache Pinot)](https://startree.ai/)**  
-
-  **Fully managed Apache Pinot**—Pinot is a real-time distributed OLAP datastore purpose-built for low-latency, high-throughput, user-facing analytics . **Best for**: teams wanting Pinot's user-facing analytics capabilities without operating the cluster—accepting managed-service pricing.
+| Platform | Description & Best For | Company Size (Valuation / Revenue) | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Snowflake](https://www.snowflake.com/)** | **Cloud data warehouse**—per-second compute billing (60s minimum) with separate storage. **Best for**: enterprises wanting a mature warehouse, though not purpose-built for high-speed telemetry. | **~$100B–$106B** market cap (~$4.68B FY26 rev) | **$2.00/credit** (Standard), **$3.00/credit** (Enterprise), **$4.00/credit** (Business Critical); storage **$23/TB-mo** | **30-day free trial** with **$400 credit** (whichever comes first). No permanent free tier. |
+| **[Datadog (Scuba lineage)](https://www.datadoghq.com/)** | **High-cardinality observability** built on event analytics—traces lineage to Scuba Analytics (formerly Interana) for self-service exploration of large-scale event data at full resolution. **Best for**: teams wanting high-cardinality observability with a mature event-analytics engine. | **~$71B–$98B** market cap (~$4.28B TTM rev) | **$15/host/mo** (Infrastructure Pro, annual; $18/mo on-demand); APM from **$31/host/mo**; Logs **$0.10/GB** ingested + **$1.70/1M events** | **Free forever**: up to **5 hosts**, **1-day** metric retention (APM/Logs excluded). **14-day free trial** with full platform access. |
+| **[Imply (Apache Druid)](https://imply.io/)** | **Commercial platform built on Apache Druid**—adds a proprietary **SQL layer** (no JOINs; single-table only), visualization module, and pre-computation. **Best for**: organizations wanting Druid's real-time ingestion with SQL access, accepting single-table limitations. | **$1.1B** valuation (Series D, $215M funding) | **$100/mo** (Starter tier, ~25 GB storage); Production Standard tiers from **~$600/mo** | **30-day free trial** with **$500 credit** (whichever comes first); ingestion & file storage fees waived; 1 project/region (Starter, A.01, or D.04). No permanent free tier. |
+| **[Honeycomb](https://www.honeycomb.io/)** | **High-cardinality observability**—event-based pricing with BubbleUp root-cause analysis, distributed tracing, and SLOs. **Best for**: teams wanting event-based investigation without per-host licensing. | **$480M** Series C valuation (~$27M–$44M ARR) | **$150/mo** (Pro plan, scales up to 750M events) | **Free forever**: **20M events/mo**, **100M** metrics data points/mo, **2 triggers**, unlimited seats/queries (no SLOs). |
+| **[StarTree (Apache Pinot)](https://startree.ai/)** | **Fully managed Apache Pinot**—real-time distributed OLAP datastore for low-latency, high-throughput, user-facing analytics. **Best for**: teams wanting Pinot's user-facing analytics without operating the cluster. | **~$425M+** valuation (~$20M–$27M+ ARR) | **$0.21/hr per vCPU** (Public SaaS) or **$0.11/hr per vCPU** (BYOC) | **10-day free benchmark / trial** (request-based POC). No permanent free tier. |
+| **[Firebolt](https://www.firebolt.io/)** | **Cloud data warehouse with per-second compute billing**—decoupled storage and compute with aggressive columnar compression. **Best for**: teams wanting low-latency analytics with per-second billing. | **~$164M** acquisition by MongoDB (peak $1.4B, ~$25M–$40M ARR) | **$0.23/FBU/hr** (or **~$0.92/hr** for small S node); storage **$27.07/TiB-mo** | **Free trial**: **$200 credit** (auto-stop after 20 min idle). No permanent SaaS free tier (Firebolt Core is free self-hosted). |
+| **[Tinybird](https://www.tinybird.co/)** | **Real-time analytics API platform** built on ClickHouse—ingest streams, write SQL, publish endpoints. **Best for**: teams wanting analytical APIs over event data without operating ClickHouse. | **~$135M–$190M** est. valuation (~$13M–$27M ARR) | **$25/mo** (Developer plan, 25 GB+ storage, up to 8 vCPUs) | **Free forever**: **0.5 vCPU** (300 vCPU-hrs/mo), **10 GB** storage, **1,000 requests/day**, **10 QPS**, **0.5 GB** query memory. |
+| **[Axiom](https://axiom.co/)** | **Observability platform for OpenTelemetry traces, logs, and metrics**—uses dedicated datasets per signal and API tokens with ingest access. **Best for**: teams wanting OTel-native observability with dataset-based organization. | **~$10M–$20M+** est. valuation (~$3M–$4M+ ARR) | **$25/mo** (Axiom Cloud Team base fee, includes 1 TB ingest, 100 GB-hrs query, 100 GB storage) | **Free forever** (Personal): **500 GB/mo** data loading, **10 GB-hrs/mo** query compute, **25 GB** storage (30-day retention). |
 
 
 
-- **[Axiom](https://axiom.co/)**  
+## 🔓 Open-Source GitHub Projects
 
-  **Observability platform accepting OpenTelemetry traces, logs, and metrics**—requires dedicated datasets per signal (Events for traces/logs, Metrics for metrics) and API tokens with ingest access . **Best for**: teams wanting OTel-native observability with dataset-based organization—accepting per-dataset configuration.
+- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![GitHub stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
+  **Real-time analytics database management system**—**Apache 2.0**, C++, **51.8k+ stars**. **Columnar storage** with vectorized query execution, LSM-tree MergeTree engines, and aggressive data pruning. **Best for**: teams wanting high-performance columnar analytics for event data—accepting operational ownership of the cluster.
 
+- **[OpenObserve](https://github.com/openobserve/openobserve)** [![GitHub stars](https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white)](https://github.com/openobserve/openobserve/stargazers)  
+  **Cloud-native observability platform**—**Apache 2.0**, Rust, **23.5k+ stars**. Built for logs, metrics, traces, and RUM with SQL/PromQL support and S3-backed Parquet storage. **Best for**: teams wanting an all-in-one, low-cost Elasticsearch/Datadog alternative.
 
+- **[VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics)** [![GitHub stars](https://img.shields.io/github/stars/VictoriaMetrics/VictoriaMetrics?style=social&color=white)](https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers)  
+  **Fast, cost-effective monitoring solution and time-series database**—**Apache 2.0**, Go, **18.4k+ stars**. Drop-in Prometheus replacement with high compression and horizontal scalability. **Best for**: high-cardinality metrics and time-series telemetry at scale.
 
-- **[Honeycomb](https://www.honeycomb.io/)**  
+- **[QuestDB](https://github.com/questdb/questdb)** [![GitHub stars](https://img.shields.io/github/stars/questdb/questdb?style=social&color=white)](https://github.com/questdb/questdb/stargazers)  
+  **High-performance time-series SQL database**—**Apache 2.0**, Java/C++, **17.6k+ stars**. Columnar storage with SIMD-accelerated execution and InfluxDB line protocol support. **Best for**: ultra-low-latency ingestion and time-series SQL analytics.
 
-  **High-cardinality observability**—event-based pricing with BubbleUp root-cause analysis and SLOs. **Best for**: teams wanting event-based investigation without per-host licensing.
+- **[Apache Doris](https://github.com/apache/doris)** [![GitHub stars](https://img.shields.io/github/stars/apache/doris?style=social&color=white)](https://github.com/apache/doris/stargazers)  
+  **MPP-based real-time analytical database**—**Apache 2.0**, C++/Java, **16.4k+ stars**. Supports both high-concurrency point queries and high-throughput ad-hoc OLAP with full MySQL protocol compatibility. **Best for**: unified real-time reporting, logs, and lakehouse analytics.
 
+- **[Apache Druid](https://github.com/apache/druid)** [![GitHub stars](https://img.shields.io/github/stars/apache/druid?style=social&color=white)](https://github.com/apache/druid/stargazers)  
+  **High-performance real-time analytics database**—**Apache 2.0**, Java, **14.1k+ stars**. **Ingests from Kafka and batch sources**; data is immediately queryable upon ingestion. **Critical limitations**: **does not support JOINs** (single-table only) and **does not support SQL** in the open-source version—uses a BigTable-like API. **Best for**: teams needing real-time ingestion and fast single-table aggregation.
 
+- **[StarRocks](https://github.com/StarRocks/starrocks)** [![GitHub stars](https://img.shields.io/github/stars/StarRocks/starrocks?style=social&color=white)](https://github.com/StarRocks/starrocks/stargazers)  
+  **Next-gen sub-second MPP OLAP database**—**Apache 2.0**, C++/Java, **12.4k+ stars**. Vectorized engine with CBO optimizer, excelling at multi-table JOINs and real-time mutable data. **Best for**: real-time analytics requiring complex JOINs without denormalization.
 
-- **[Tinybird](https://www.tinybird.co/)**  
+- **[GreptimeDB](https://github.com/GreptimeTeam/greptimedb)** [![GitHub stars](https://img.shields.io/github/stars/GreptimeTeam/greptimedb?style=social&color=white)](https://github.com/GreptimeTeam/greptimedb/stargazers)  
+  **Cloud-native unified observability database**—**Apache 2.0**, Rust, **6.9k+ stars**. Combines metrics, logs, and traces in a single distributed engine with SQL and PromQL. **Best for**: unified cloud-native telemetry on object storage.
 
-  **Real-time analytics API platform** built on ClickHouse—ingest streams, write SQL, publish endpoints. **Best for**: teams wanting analytical APIs over event data without operating ClickHouse.
+- **[Apache Pinot](https://github.com/apache/pinot)** [![GitHub stars](https://img.shields.io/github/stars/apache/pinot?style=social&color=white)](https://github.com/apache/pinot/stargazers)  
+  **Real-time distributed OLAP datastore**—**Apache 2.0**, Java, **6.2k+ stars**. **Ingests from batch (HDFS, S3, ADLS, GCS) and stream (Kafka) sources**; purpose-built for low-latency, high-throughput user-facing analytics. **Best for**: teams needing user-facing real-time analytics—accepting Pinot's segment-based architecture.
 
-
-
-- **[Firebolt](https://www.firebolt.io/)**  
-
-  **Cloud data warehouse with per-second compute billing**—storage at $27.07/TiB-month, compute from $0.23/FBU/hr. **Best for**: teams wanting low-latency analytics with per-second billing.
-
-
-
-- **[Snowflake](https://www.snowflake.com/)**  
-
-  **Cloud data warehouse**—Standard $2.00/credit, Enterprise $3.00/credit, Business Critical $4.00/credit. **Best for**: enterprises wanting a mature warehouse—not purpose-built for high-speed telemetry.
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[ClickHouse](https://github.com/ClickHouse/ClickHouse)**  
-
-  **Real-time analytics database management system**—**Apache 2.0**, C++, **21M+ repo size** . **Columnar storage** with vectorized query execution, LSM-tree MergeTree engines, and aggressive data pruning. **Best for**: teams wanting high-performance columnar analytics for event data—accepting operational ownership of the cluster.
-
-
-
-- **[Apache Druid](https://github.com/apache/druid)**  
-
-  **High-performance real-time analytics database**—**Apache 2.0**, Java . **Ingests from Kafka and batch sources**; data is immediately queryable upon ingestion . **Critical limitations**: **does not support JOINs** (single-table only) and **does not support SQL** in the open-source version—uses a BigTable-like API . **Best for**: teams needing real-time ingestion and fast single-table aggregation—accepting no JOINs and no native SQL.
-
-
-
-- **[Apache Pinot](https://github.com/apache/pinot)**  
-
-  **Real-time distributed OLAP datastore**—**Apache 2.0**, Java, **6,183 GitHub stars** . **Ingests from batch (HDFS, S3, ADLS, GCS) and stream (Kafka) sources**; purpose-built for low-latency, high-throughput user-facing analytics . **Best for**: teams needing user-facing real-time analytics—accepting Pinot's segment-based architecture and operational complexity.
-
-
+- **[ScubaDuck](https://github.com/ezyang/scubaduck)** [![GitHub stars](https://img.shields.io/github/stars/ezyang/scubaduck?style=social&color=white)](https://github.com/ezyang/scubaduck/stargazers)  
+  **Reimplementation of Scuba's frontend query interface with DuckDB**—**63 stars**. Brings Scuba's **exploration-oriented UI** (time series by default, always-visible filters/groupings, URL-as-query-history) to DuckDB. **Best for**: developers wanting Scuba-style exploratory query UX on local DuckDB data.
 
 - **[Wadjet](https://pkg.go.dev/module/wadjet)**  
-
-  **Distributed SQL analytics engine in Go**—**no JVM, no CGo**, PostgreSQL wire protocol, vectorized columnar OLAP over Parquet and Apache Iceberg . **Network-telemetry-native**: first-class IPv4/IPv6/CIDR/MAC/Port/Protocol types with **100+ network functions** . **Performance**: standalone process answers on PostgreSQL wire protocol **43 ms after exec**, idles at **~46 MiB RSS** . **Benchmark**: on SF100 TPC-H on S3, Wadjet **beat Trino 470**—steady suite **198.5s vs 221.2s (−10%)**, per-query geomean −19%, 12 of 22 queries won . **Best for**: network telemetry analytics with SQL and PostgreSQL wire compatibility—accepting a newer, smaller project.
-
-
-
-- **[ScubaDuck](https://github.com/ezyang/scubaduck)**  
-
-  **Reimplementation of Scuba's frontend query interface with DuckDB**—Scuba is Meta's internal real-time database; ScubaDuck brings its **exploration-oriented UI** (time series by default, always-visible filters/groupings, URL-as-query-history, custom columns with SQL functions) to DuckDB . **Critical caveat**: misses Scuba's main value—**distributed, real-time database with fast queries**—but the UI is valuable for "small" databases . **Best for**: developers wanting Scuba-style exploratory query UX on local DuckDB data.
+  **Distributed SQL analytics engine in Go**—**no JVM, no CGo**, PostgreSQL wire protocol, vectorized columnar OLAP over Parquet and Apache Iceberg. **Network-telemetry-native**: first-class IPv4/IPv6/CIDR/MAC/Port/Protocol types with **100+ network functions**. **Best for**: network telemetry analytics with SQL and PostgreSQL wire compatibility.
 
 
 
@@ -142,7 +119,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -160,7 +137,20 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## 📈 Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-High-Speed-Telemetry-Analytics&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-High-Speed-Telemetry-Analytics&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-High-Speed-Telemetry-Analytics&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-High-Speed-Telemetry-Analytics&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome-High-Speed-Telemetry-Analytics**! 🙏 If you find this list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new projects
+- 📢 **Sharing** it with your team and community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+## ⚠️ Disclaimer
 
 
 
